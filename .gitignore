@@ -41,4 +41,6 @@ google-services.json
 node_modules/
 
 arc_*/
+1dm_*/
 *.apkm
+*.apks
